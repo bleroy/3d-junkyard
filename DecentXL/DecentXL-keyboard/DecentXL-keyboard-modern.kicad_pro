@@ -3,6 +3,8 @@
     "3dviewports": [],
     "design_settings": {
       "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
         "apply_defaults_to_fp_fields": false,
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
@@ -48,17 +50,60 @@
         "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|293133096|128483031|7d0cbf89-968b-41c4-b0ed-c1a0958fb15e|d3619ed0-5096-4073-95db-0ae46aa4d4d1",
+          ""
+        ],
+        [
+          "courtyards_overlap|295673096|130028793|a23dce5f-63fb-4ab1-b1d5-f45451fb2ccb|d3619ed0-5096-4073-95db-0ae46aa4d4d1",
+          ""
+        ],
+        [
+          "courtyards_overlap|298213096|128483031|a23dce5f-63fb-4ab1-b1d5-f45451fb2ccb|ae882d31-3c8f-4c48-b343-f6b014b8e37f",
+          ""
+        ],
+        [
+          "courtyards_overlap|300757669|130021793|8db03bff-8e6a-49dc-97ec-2139c3d0a073|ae882d31-3c8f-4c48-b343-f6b014b8e37f",
+          ""
+        ],
+        [
+          "courtyards_overlap|303288522|130021793|55b08fef-5a39-49bb-9796-95d2601ba89f|8db03bff-8e6a-49dc-97ec-2139c3d0a073",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "warning",
+        "clearance": "error",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
@@ -71,6 +116,7 @@
         "extra_footprint": "warning",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
@@ -89,6 +135,7 @@
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
@@ -108,11 +155,14 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
-        "unresolved_variable": "error",
+        "unresolved_variable": "ignore",
         "via_dangling": "warning",
         "zones_intersect": "error"
       },
@@ -183,7 +233,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -210,21 +262,37 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
+      "bom_rev": "",
       "dist": "",
       "distpn": "",
       "internal_id": "",
       "mfg": "",
-      "mpn": ""
+      "mpn": "",
+      "sch_revision": "5 Rainbow"
     },
     "layer_pairs": [],
     "layer_presets": [],
     "viewports": []
   },
   "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
   "cvpcb": {
     "equivalence_files": []
   },
@@ -415,11 +483,14 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "ignore",
@@ -442,6 +513,7 @@
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
       "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
       "undefined_netclass": "error",
@@ -462,7 +534,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -473,17 +545,49 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.15,
+        "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 1.0,
+        "via_drill": 0.6
       }
     ],
     "meta": {
-      "version": 4
+      "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "+5V": [
+        "Power"
+      ],
+      "GND": [
+        "Power"
+      ],
+      "Net-(D1-A)": [
+        "Power"
+      ],
+      "POWER": [
+        "Power"
+      ],
+      "PWR_LED": [
+        "Power"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -502,6 +606,10 @@
   },
   "schematic": {
     "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
@@ -537,14 +645,8 @@
         },
         {
           "group_by": false,
-          "label": "JLCPCB Part #",
-          "name": "JLCPCB Part #",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Rotation Offset",
-          "name": "Rotation Offset",
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
           "show": true
         },
         {
@@ -557,7 +659,7 @@
           "group_by": false,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -582,6 +684,24 @@
           "label": "FT Origin",
           "name": "FT Origin",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "FT Rotation Offset",
+          "name": "FT Rotation Offset",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -591,6 +711,7 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
+    "bus_aliases": {},
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -598,6 +719,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
+      "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -621,6 +743,7 @@
     "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "../Media/",
+    "reuse_designators": true,
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -629,13 +752,296 @@
     "spice_save_all_dissipations": false,
     "spice_save_all_voltages": false,
     "subpart_first_id": 65,
-    "subpart_id_separator": 0
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "DecentXL-keyboard-modern.kicad_sch",
+        "name": "DecentXL-keyboard-modern",
+        "uuid": "a9892182-6906-43e4-9038-45744b4ac951"
+      }
+    ],
+    "used_designators": "SWStar1,SWPlus1,SWN1,D1-126,#PWR1-142,SWA1,SWI1,C1-68,SW1-12,SWLT1,SWB1,H1-4,SWX1,R1-3,SWSpc1,SWCps1,J1,J4-6,SWEsc1,SWBrk1,SWGT1,SWC1,SWComma1,SWS1,SWCtl1,SWD1,SWDash1,U1,SWDel1,SWPeriod1,SWE1,SWEqual1,SWF1,SWG1,SWStart1,SWH1,SWHlp1,SWTab1,SWInv1,SWSelect1,SWJ1,SWK1,SWSemi1,SWL1,SWLeftSft1,SWM1,SWSlash1,SWO1,SWQ1,SWOption1,SWP1,SWR1,SWReset1,SWRet1,SWRightSft1,SWT1,SWU1,SWV1,SWW1,SWY1,SWZ1,TP1-20,TP24-32",
+    "variants": []
   },
   "sheets": [
     [
       "a9892182-6906-43e4-9038-45744b4ac951",
-      "Root"
+      "DecentXL-keyboard-modern"
+    ],
+    [
+      "cb12b769-83a6-492b-a0a4-3201c6a0c965",
+      "RGB_LED"
+    ],
+    [
+      "e2aaf497-5740-4926-a11b-570086145783",
+      "RGB_LED1"
+    ],
+    [
+      "a4b48961-1738-4062-8332-0f2fac2f7287",
+      "RGB_LED2"
+    ],
+    [
+      "b4252ebb-7ed6-4c1e-aa08-d8675bef8188",
+      "RGB_LED3"
+    ],
+    [
+      "0d735d04-3d8e-4535-afa5-0a1d1bb7aef1",
+      "RGB_LED4"
+    ],
+    [
+      "f32747f8-6de4-4640-89b3-dfe2833c4376",
+      "RGB_LED5"
+    ],
+    [
+      "afb2d1bf-c33b-4f01-bab0-19cba688b860",
+      "RGB_LED6"
+    ],
+    [
+      "bbe6fa6d-c527-43de-be33-3a98b092ff2a",
+      "RGB_LED7"
+    ],
+    [
+      "aadebe0f-3ddb-4a15-ab11-6f08cf895d09",
+      "RGB_LED8"
+    ],
+    [
+      "2688e04f-3fc6-454e-8e5f-bb6b51fea4a8",
+      "RGB_LED9"
+    ],
+    [
+      "8a3c2dee-498d-4eb0-9d10-391e26025271",
+      "RGB_LED10"
+    ],
+    [
+      "5eae8d59-21ff-448e-b932-2282b7b73377",
+      "RGB_LED11"
+    ],
+    [
+      "2da5b29f-2683-45ff-a365-64b6b3e6d669",
+      "RGB_LED12"
+    ],
+    [
+      "613ef140-fb45-4eb4-9125-89a3ac8eeb63",
+      "RGB_LED13"
+    ],
+    [
+      "5dbb04d1-8b74-428f-9f1f-462375ddd519",
+      "RGB_LED14"
+    ],
+    [
+      "8a1fb8da-c663-4a1e-87ef-752599bdd7a7",
+      "RGB_LED15"
+    ],
+    [
+      "852a71f5-1a5e-46ad-9211-b11374594fec",
+      "RGB_LED16"
+    ],
+    [
+      "a1989a58-f5db-4065-9678-7c4a439de23c",
+      "RGB_LED17"
+    ],
+    [
+      "b632e874-62cc-4e21-90f5-09916525b085",
+      "RGB_LED18"
+    ],
+    [
+      "eb361c1b-834e-4451-8e97-90c7065883bf",
+      "RGB_LED19"
+    ],
+    [
+      "e09df16a-bbdc-41f3-bb4b-3ece3d133c36",
+      "RGB_LED20"
+    ],
+    [
+      "022c7586-9d23-4b47-870f-651bde994511",
+      "RGB_LED21"
+    ],
+    [
+      "60029d43-81ea-496b-a014-44591a166f85",
+      "RGB_LED22"
+    ],
+    [
+      "f46093d5-6f4b-4c4d-9ef3-c091ad21ae07",
+      "RGB_LED23"
+    ],
+    [
+      "9fc72614-2017-4772-ad8a-5ee2251e16c2",
+      "RGB_LED24"
+    ],
+    [
+      "678d025d-0375-4df4-bd4e-7bffe3519bb5",
+      "RGB_LED25"
+    ],
+    [
+      "e4d3a7a5-81be-491a-aa79-05518468fedc",
+      "RGB_LED26"
+    ],
+    [
+      "17724cda-fc3c-4689-b0d1-d1ab4bfb4ea0",
+      "RGB_LED27"
+    ],
+    [
+      "1f2af016-6132-4257-af92-c55b01f5b048",
+      "RGB_LED28"
+    ],
+    [
+      "2a9a6daa-26f3-43fc-8e8d-cd1c1d29d1e3",
+      "RGB_LED29"
+    ],
+    [
+      "d78fbc47-f1b8-4c8e-bfef-cb756ddfe585",
+      "RGB_LED30"
+    ],
+    [
+      "d6b09d44-29eb-4a58-a82b-f762991b37f5",
+      "RGB_LED31"
+    ],
+    [
+      "9b1716f3-e00c-4744-ac29-72f0d99bbd38",
+      "RGB_LED32"
+    ],
+    [
+      "9e352533-baac-4de1-a538-853ec6354d05",
+      "RGB_LED33"
+    ],
+    [
+      "cf942520-d8f1-4d76-b5c8-5690db6cb1bb",
+      "RGB_LED34"
+    ],
+    [
+      "1ef3b35e-a6c3-4a37-b67f-f7871502a009",
+      "RGB_LED35"
+    ],
+    [
+      "f88a3be1-6f27-4565-abd5-c9472fbacf6a",
+      "RGB_LED36"
+    ],
+    [
+      "73fb7532-55ba-4cc5-b474-f76f19b44502",
+      "RGB_LED37"
+    ],
+    [
+      "02244690-d7de-493a-b271-9d0a25d3792e",
+      "RGB_LED38"
+    ],
+    [
+      "c97eaac8-e48c-4d14-b7d8-270fe408304d",
+      "RGB_LED39"
+    ],
+    [
+      "57723977-e1ab-4943-a5b3-45663f696bcd",
+      "RGB_LED40"
+    ],
+    [
+      "e73b03be-ba31-4732-b141-4784f905b83d",
+      "RGB_LED41"
+    ],
+    [
+      "bcab0ad8-512a-49a9-a65b-8e369a7fe990",
+      "RGB_LED42"
+    ],
+    [
+      "2ff81d69-89e9-425b-9f19-13311f58a391",
+      "RGB_LED43"
+    ],
+    [
+      "a06282ca-e4ed-4b26-b93b-ae010f6be99c",
+      "RGB_LED44"
+    ],
+    [
+      "40fc53e8-7968-4eb8-aa69-06be16ec5cb7",
+      "RGB_LED45"
+    ],
+    [
+      "897dbb94-b305-4ce7-b6f7-1d577ac2250e",
+      "RGB_LED46"
+    ],
+    [
+      "e8c4d1c1-a815-4fbc-b796-a764941604c4",
+      "RGB_LED47"
+    ],
+    [
+      "3439b471-bce2-4d42-8d6a-c8df0dfef8a1",
+      "RGB_LED48"
+    ],
+    [
+      "410f2f97-eb54-4cb4-830a-19b0b3af087e",
+      "RGB_LED49"
+    ],
+    [
+      "755ee743-de37-41f8-8121-d186549c465e",
+      "RGB_LED50"
+    ],
+    [
+      "6c06cca5-9c02-4efa-9391-2edb12f99af1",
+      "RGB_LED51"
+    ],
+    [
+      "c3311d2d-ead7-4d9f-a82e-fd62da1cb2b8",
+      "RGB_LED52"
+    ],
+    [
+      "c715ad7a-aa06-4e68-bfd3-69813f16bc19",
+      "RGB_LED53"
+    ],
+    [
+      "8f4a56ab-10eb-4bef-a043-ca0dd52b9d8e",
+      "RGB_LED54"
+    ],
+    [
+      "f36c9b05-eb9d-4060-a03d-0224d65b6e89",
+      "RGB_LED55"
+    ],
+    [
+      "1d0c1d60-8a3f-424a-8f1f-834574b8f66c",
+      "RGB_LED56"
+    ],
+    [
+      "769a55df-37cf-4a19-8210-22c8de4df3be",
+      "RGB_LED57"
+    ],
+    [
+      "9e28f309-02bb-45b5-8869-bd815dad5d3f",
+      "RGB_LED58"
+    ],
+    [
+      "6b11633b-eada-437c-9a60-518e22b096a8",
+      "RGB_LED59"
+    ],
+    [
+      "09e0a1b6-c602-4b54-a127-e5d3866958c6",
+      "RGB_LED60"
+    ],
+    [
+      "1d8ad51a-3ae6-4285-98f8-20a869758098",
+      "RGB_LED61"
+    ],
+    [
+      "de6cbe75-d00b-43f5-94c2-a5df618a13c9",
+      "RGB_LED62"
+    ],
+    [
+      "163b8f87-8e25-40eb-b33b-88ac35463b51",
+      "RGB_LED63"
+    ],
+    [
+      "7fb21523-df77-4524-83f4-6c729c33d77b",
+      "RGB_LED64"
+    ],
+    [
+      "8a2d8978-9686-4ea5-83d8-994c1375e4d5",
+      "RGB_LED65"
+    ],
+    [
+      "2160fbfc-aabe-4f7e-b3ef-ba8e99475dbd",
+      "RGB_LED66"
     ]
   ],
-  "text_variables": {}
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
 }
