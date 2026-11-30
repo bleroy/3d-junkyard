@@ -46443,6 +46443,12 @@
 		(path "/0f52680d-b3d3-4e06-9c7e-f835153952a5")
 		(sheetname "/")
 		(sheetfile "DecentXL-keyboard-modern.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -98672,6 +98678,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9b07fc00-68a6-44a1-80e6-796173c89dd2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3038b578-a47c-43e3-a362-34c7769dc7d9")
 			(effects
 				(font
 					(size 1 1)
