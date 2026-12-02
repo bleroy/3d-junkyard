@@ -100,7 +100,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(grid_origin 80.4052 50.625)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
@@ -34145,15 +34144,15 @@
 			(uuid "dc675ae9-3173-4ae3-98c6-82acd25b6ad8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/SM03B-SRSS-TB_LF_SN_P.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1 -0.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -56586,22 +56585,6 @@
 		(uuid "f060bf58-15ca-4b4f-a0be-8cb8c67c438e")
 	)
 	(segment
-		(start 46.9152 61.925)
-		(end 47.79 61.925)
-		(width 0.127)
-		(layer "B.Cu")
-		(net "/XOUT")
-		(uuid "1846f363-1c91-4ad8-91fc-8b63089ef0bf")
-	)
-	(segment
-		(start 46.2152 62.625)
-		(end 46.9152 61.925)
-		(width 0.127)
-		(layer "B.Cu")
-		(net "/XOUT")
-		(uuid "d653dc33-9efa-4a02-9401-9ce8294cc59d")
-	)
-	(segment
 		(start 25.8052 32.321014)
 		(end 25.8052 30.725)
 		(width 0.127)
@@ -56656,6 +56639,22 @@
 		(layer "B.Cu")
 		(net "ROTARY_BTN")
 		(uuid "d2232a45-88c0-464e-bac0-99cf3fda9757")
+	)
+	(segment
+		(start 46.9152 61.925)
+		(end 47.79 61.925)
+		(width 0.127)
+		(layer "B.Cu")
+		(net "/XOUT")
+		(uuid "1846f363-1c91-4ad8-91fc-8b63089ef0bf")
+	)
+	(segment
+		(start 46.2152 62.625)
+		(end 46.9152 61.925)
+		(width 0.127)
+		(layer "B.Cu")
+		(net "/XOUT")
+		(uuid "d653dc33-9efa-4a02-9401-9ce8294cc59d")
 	)
 	(segment
 		(start 57.660001 60.324999)
