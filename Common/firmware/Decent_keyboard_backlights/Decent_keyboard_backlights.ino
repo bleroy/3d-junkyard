@@ -14,9 +14,9 @@
 #include <avr/pgmspace.h>
 
 // Uncomment the line corresponding to the keyboard you want to compile for
-// #define DECENTXE       // DecentXE Rainbow
+#define DECENTXE       // DecentXE Rainbow
 // #define DECENTXE_LP    // DecentXE low-profile
-#define DECENTXL       // DecentXL Rainbow
+// #define DECENTXL       // DecentXL Rainbow
 
 // #define DIAGNOSTICS_MODE // Uncomment to get diagnostics on some of the LEDs
 
@@ -24,26 +24,26 @@
 #define EFFECT_BTN_PIN      1
 #define HUE_BTN_PIN         3
 
-#define LONG_PRESS_DELAY    60
+#define LONG_PRESS_DELAY    90
 #define LONG_PRESS_INTERVAL 4
 #define DEBOUNCE            2
 
 enum effect
 {
   OFF = 0,
-  WHITE,
-  SOLID,
-  RAINBOW_GLOBAL,
-  RAINBOW_RTL,
-  RAINBOW_LTR,
-  RAINBOW_UP,
-  RAINBOW_DOWN,
-  RAINBOW_RADIAL,
-  BEACH_BALL,
-  GHOST_IN_THE_SHELL,
-  RANDOMIZED
+  WHITE = 1,
+  SOLID = 2,
+  RAINBOW_GLOBAL = 3,
+  RAINBOW_LEFT = 4,
+  RAINBOW_RIGHT = 5,
+  RAINBOW_UP = 6,
+  RAINBOW_DOWN = 7,
+  RAINBOW_RADIAL = 8,
+  BEACH_BALL = 9,
+  GHOST_IN_THE_SHELL = 10,
+  RANDOMIZED = 11
 };
-#define MAX_EFFECT 9
+#define MAX_EFFECT 11
 
 #define RED     0
 #define YELLOW  6000
@@ -81,23 +81,23 @@ const uint8_t led_coords[LED_COUNT][2] PROGMEM = {
 #define HEIGHT   102
 
 #elif defined DECENTXL
-#define LED_COUNT 66
+#define LED_COUNT 67
 const uint8_t led_coords[LED_COUNT][2] PROGMEM = {
   { 255, 0 }, { 255, 16 }, { 255, 16 }, { 255, 47 }, { 255, 62 },
   { 0, 0 }, { 16, 0 }, { 32, 0 }, { 48, 0 }, { 63, 0 }, { 79, 0 }, { 95, 0 }, { 111, 0 }, { 127, 0 }, { 143, 0 }, { 159, 0 }, { 175, 0 }, { 190, 0 }, { 214, 0 },
-  { 220, 23 }, { 210, 15 }, { 198, 16 }, { 166, 16 }, { 151, 16 }, { 135, 16 }, { 119, 16 }, { 103, 16 }, { 87, 16 }, { 71, 16 }, { 55, 16 }, { 40, 16 }, { 24, 16 }, { 4, 16 },
+  { 220, 23 }, { 210, 15 }, { 198, 16 }, {182, 16}, { 166, 16 }, { 151, 16 }, { 135, 16 }, { 119, 16 }, { 103, 16 }, { 87, 16 }, { 71, 16 }, { 55, 16 }, { 40, 16 }, { 24, 16 }, { 4, 16 },
   { 6, 31 }, { 28, 31 }, { 43, 31 }, { 59, 31 }, { 75, 31 }, { 91, 31 }, { 107, 31 }, { 123, 31 }, { 139, 31 }, { 155, 31 }, { 170, 31 }, { 186, 31 }, { 202, 31 },
   { 222, 47 }, { 200, 47 }, { 178, 47 }, { 162, 47 }, { 146, 47 }, { 131, 47 }, { 115, 47 }, { 99, 47 }, { 83, 47 }, { 67, 47 }, { 51, 47 }, { 35, 47 }, { 10, 47 },
   { 50, 62 }, { 63, 62 }, { 85, 62 }, { 109, 62 }, { 133, 62 }, { 155, 62 }, { 168, 62 }
 };
 #define CENTER_X 127
 #define CENTER_Y 31
-#define HEIGHT   102
+#define HEIGHT   62
 #endif
 
 uint8_t  base_wheel = 0;
 uint32_t base_color = 0;
-uint32_t frame = 0;
+uint32_t frame = UINT16_MAX - 100; // Start high so a bug in cycling back to the origin shows early when debugging
 int effect_btn_pressed = -1;
 int hue_btn_pressed = -1;
 
@@ -119,7 +119,7 @@ uint16_t settingsChecksum(Settings settings)
   return settings.hue + settings.brightness + settings.speed + settings.effect;
 }
 
-Settings settings = {0, RAINBOW_RADIAL, 3, MAX_BRIGHTNESS >> 3, PURPLE};
+Settings settings = {0, RAINBOW_RADIAL, 1, MAX_BRIGHTNESS >> 4, PURPLE};
 
 unsigned long lastSettingsUpdate = 0; // never
 #define SETTINGS_PERISTENCE_DELAY 3000 // ms
@@ -127,9 +127,18 @@ unsigned long lastSettingsUpdate = 0; // never
 Adafruit_NeoPixel pixels = Adafruit_NeoPixel(LED_COUNT, PIXEL_PIN);
 
 // Converts a hue in hundredths of degrees (0-36000)) to an RGB pixel color
-uint32_t hue(uint16_t hue) 
+uint32_t hue(uint32_t hue) 
 {
-  return pixels.ColorHSV(((uint32_t)hue << 16) / MAX_HUE, 255, 255);
+  // The library expects a hue from 0 to 65535, we use hundredths of degrees, so 0-36000
+  // This multiplies by 65536 then divides by 36000, so 0 -> 0 and 35999 -> 65535, approximately
+  // No overflow check is done, make sure upstream to keep the hue within [0, 36000[
+  return pixels.ColorHSV((uint16_t)(((hue << 16) / MAX_HUE) & 0xFFFF), 255, 255);
+}
+
+// Temporally and spatially cycles hues
+uint32_t cycleHue(uint16_t t, uint8_t d) {
+  // Add space and time, normalize to 16 bits
+  return pixels.ColorHSV((uint16_t)(((uint32_t)t + ((uint32_t)d) << 8) & 0xFFFF), 255, 255);
 }
 
 // Converts RGB components into a pixel color
@@ -163,7 +172,7 @@ void setup()
     sprites_y[i] = INT_MIN;
   }
 
-  // Read settings from EEPROM
+  // Read settings from EEPROM if the checksum is correct
   Settings epromSettings;
   EEPROM.get(0, epromSettings);
   if (epromSettings.checksum == settingsChecksum(epromSettings))
@@ -178,7 +187,7 @@ void setup()
 
 void loop() 
 {
-  uint16_t moment = frame * (1 << settings.speed);
+  uint32_t moment = frame << settings.speed;
   switch(settings.effect)
   {
     case OFF:
@@ -199,35 +208,35 @@ void loop()
     case RAINBOW_GLOBAL:
       for(int i=0; i < LED_COUNT; i++) 
       {
-        pixels.setPixelColor(i, hue(((moment >> 2) * MAX_HUE / 3600) % MAX_HUE));
+        pixels.setPixelColor(i, cycleHue(moment >> 3, 0));
       }
       break;
-    case RAINBOW_RTL:
+    case RAINBOW_LEFT:
       for(int i=0; i < LED_COUNT; i++)
       {
         uint16_t x = fetchCoord(i, 0);
-        pixels.setPixelColor(i, hue((((moment >> 2) + 255 + x) * MAX_HUE / 255) % MAX_HUE));
+        pixels.setPixelColor(i, cycleHue(moment >> 2, x));
       }
       break;
-    case RAINBOW_LTR:
+    case RAINBOW_RIGHT:
       for(int i=0; i < LED_COUNT; i++)
       {
         uint8_t x = fetchCoord(i, 0);
-        pixels.setPixelColor(i, hue((((moment >> 2) + 255 - x) * MAX_HUE / 255) % MAX_HUE));
+        pixels.setPixelColor(i, cycleHue(moment >> 2, 255 - x));
       }
       break;
     case RAINBOW_UP:
       for(int i=0; i < LED_COUNT; i++)
       {
         uint8_t y = fetchCoord(i, 1);
-        pixels.setPixelColor(i, hue((((moment >> 2) + 255 - y) * MAX_HUE / 255) % MAX_HUE));
+        pixels.setPixelColor(i, cycleHue(moment >> 2, y));
       }
       break;
     case RAINBOW_DOWN:
       for(int i=0; i < LED_COUNT; i++)
       {
         uint8_t y = fetchCoord(i, 1);
-        pixels.setPixelColor(i, hue((((moment >> 2) + 255 - y) * MAX_HUE / 255) % MAX_HUE));
+        pixels.setPixelColor(i, cycleHue(moment >> 2, 255 - y));
       }
       break;
     case RAINBOW_RADIAL:
@@ -236,7 +245,7 @@ void loop()
         float x = fetchCoord(i, 0) - CENTER_X;
         float y = fetchCoord(i, 1) - CENTER_Y;
         uint8_t distFromCenter = sqrt(x*x + y*y);
-        pixels.setPixelColor(i, hue((((moment >> 2) + 255 - distFromCenter) * MAX_HUE / 255) % MAX_HUE));
+        pixels.setPixelColor(i, cycleHue(moment >> 2, 255 - distFromCenter));
       }
       break;
     case BEACH_BALL:
@@ -244,8 +253,8 @@ void loop()
       {
         float x = 0.0 + fetchCoord(i, 0) - CENTER_X;
         float y = 0.0 + fetchCoord(i, 1) - CENTER_Y;
-        uint16_t angle = atan2f(y, x) * MAX_HUE / M_PI + MAX_HUE;
-        pixels.setPixelColor(i, hue(((angle >> 1) + (moment << 4)) % MAX_HUE));
+        uint8_t angle = atan2f(y, x) * 127 / M_PI;
+        pixels.setPixelColor(i, cycleHue(moment >> 2, angle));
       }
       break;
     case GHOST_IN_THE_SHELL:
@@ -315,7 +324,7 @@ void loop()
     if (effect_btn_pressed > DEBOUNCE && effect_btn_pressed < LONG_PRESS_DELAY)
     {
       // Short press -> cycle effects
-      settings.effect = (settings.effect + 1) % (MAX_EFFECT + 1);
+      settings.effect = settings.effect == MAX_EFFECT ? OFF : settings.effect + 1;
       lastSettingsUpdate = millis();
     }
     effect_btn_pressed = -1;
@@ -358,7 +367,7 @@ void loop()
     diag_state = hue(GREEN);
   }
 
-  #ifdef DIAGNOSTICS_MODE
+  #ifdef DIAGNOSTICS_MODE]
   pixels.setPixelColor(0, diag_state);
   pixels.setPixelColor(1, hue(MAX_HUE * settings.effect / MAX_EFFECT));
   pixels.setPixelColor(2, hue(MAX_HUE * settings.brightness / MAX_BRIGHTNESS));
@@ -376,7 +385,7 @@ void loop()
 
   // Display the frame and advance it
   pixels.show();
-  frame = frame < UINT16_MAX ? frame + 1 : 0;
+  frame = (frame + 1) % UINT16_MAX;
 }
 
 
