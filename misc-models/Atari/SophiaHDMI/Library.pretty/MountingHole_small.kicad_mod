@@ -8,7 +8,7 @@
 	(property "Reference" "H1"
 		(at 0 -2.95 180)
 		(layer "F.SilkS")
-		(uuid "3808edc7-4fa8-46fc-8f13-d8caaa26e5cd")
+		(uuid "759199cb-0baa-4e5e-a4fc-b12f99877a33")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "MountingHole_Pad"
 		(at 0 2.95 180)
 		(layer "F.Fab")
-		(uuid "8a5af9b0-a241-4248-8741-d5aa7ce1efb6")
+		(uuid "aa89256e-1160-4475-82de-a009113f2cda")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7dc8492b-e0d7-4b41-9b38-986e70b5be0a")
+		(uuid "c895899e-5dfe-4879-a5c1-9176d0c71e53")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "816cf44b-1006-4f1f-987f-4e73cb159521")
+		(uuid "98645663-0c99-42ba-ba03-91052a52d57e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +53,7 @@
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "6a983b9a-9b2f-4aae-909a-ba1ebba3e291")
+		(uuid "3839f02d-8c0b-4f58-a33f-da30921a6749")
 		(effects
 			(font
 				(size 1 1)
@@ -75,7 +75,7 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "8761ae71-014d-4c75-b8a2-3155699ce49d")
+		(uuid "b6a3bfce-261a-4992-b5b0-2a711bbb7292")
 	)
 	(fp_circle
 		(center 0 0)
@@ -86,12 +86,12 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "3c4f76b6-d49a-41e8-a3b2-03d0b8b9f898")
+		(uuid "c9533f34-e83a-4640-8414-7d0ade9af047")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 180)
 		(layer "F.Fab")
-		(uuid "4a29aaed-68b1-4881-8a4b-94c523bccd61")
+		(uuid "d517a512-da59-4d21-9d61-495e9701dc6a")
 		(effects
 			(font
 				(size 1 1)
@@ -99,13 +99,13 @@
 			)
 		)
 	)
-	(pad "" thru_hole circle
+	(pad "1" thru_hole circle
 		(at 0 0)
 		(size 1.5 1.5)
 		(drill 0.85)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "10d6ea05-9733-4408-a4b5-6c9903ffeaa9")
+		(uuid "b6db46c2-12f3-4525-8d01-1118193de781")
 	)
 	(embedded_fonts no)
 )

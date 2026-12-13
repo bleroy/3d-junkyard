@@ -2036,6 +2036,12 @@
 		(uuid "57176038-fdc5-4c90-a398-d20a3c7fc825")
 	)
 	(junction
+		(at 195.58 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59868525-78c0-497f-aa7b-8807b0934316")
+	)
+	(junction
 		(at 153.67 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2078,10 +2084,28 @@
 		(uuid "a32532ff-6d75-42a7-8766-3ac18cb8a7f0")
 	)
 	(junction
+		(at 223.52 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7f9f3d4-f0df-4d3e-86f6-d443d27fa512")
+	)
+	(junction
 		(at 143.51 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afdea856-bb7d-41f3-8d77-761a9e7c6ff5")
+	)
+	(junction
+		(at 195.58 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4f11a23-9aa9-460e-940f-f70614aed574")
+	)
+	(junction
+		(at 208.28 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cee05361-3422-4999-a4bf-70f39dd76245")
 	)
 	(junction
 		(at 215.9 137.16)
@@ -2114,6 +2138,12 @@
 		(uuid "e8f0bef1-8ca2-4254-8dee-a36388bc8c4c")
 	)
 	(junction
+		(at 215.9 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebb26780-be1e-4ddb-8fc0-362ed7395add")
+	)
+	(junction
 		(at 96.52 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2124,6 +2154,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9da7345-69a9-431f-849a-07571615e312")
+	)
+	(junction
+		(at 200.66 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffd95f73-4644-4113-a1da-72f6c7210281")
 	)
 	(no_connect
 		(at 138.43 106.68)
@@ -2322,6 +2358,16 @@
 			(type default)
 		)
 		(uuid "28837797-f5e5-4870-ac52-985ad8c4dde0")
+	)
+	(wire
+		(pts
+			(xy 195.58 125.73) (xy 200.66 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29a31d83-f878-41e2-b8c3-57dc8706554b")
 	)
 	(wire
 		(pts
@@ -2535,6 +2581,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 125.73) (xy 223.52 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5adf3b64-7af0-4aec-ac9b-ceba39d744e1")
+	)
+	(wire
+		(pts
 			(xy 156.21 127) (xy 156.21 129.54)
 		)
 		(stroke
@@ -2625,6 +2681,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 125.73) (xy 215.9 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7437f924-e383-4e84-b446-6c65cb190331")
+	)
+	(wire
+		(pts
 			(xy 135.89 109.22) (xy 135.89 114.3)
 		)
 		(stroke
@@ -2662,6 +2728,16 @@
 			(type default)
 		)
 		(uuid "7f1d757f-31bf-4dac-9666-b53336442bfa")
+	)
+	(wire
+		(pts
+			(xy 200.66 125.73) (xy 208.28 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8670d454-9e90-4a6d-82f2-fc5fc453da2d")
 	)
 	(wire
 		(pts
@@ -2945,6 +3021,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 125.73) (xy 231.14 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6be258a-9d61-4970-92f3-66870f7ac692")
+	)
+	(wire
+		(pts
 			(xy 96.52 166.37) (xy 104.14 166.37)
 		)
 		(stroke
@@ -3152,6 +3238,16 @@
 			(type default)
 		)
 		(uuid "fb715368-8c4f-411c-a724-485aae3a2bb4")
+	)
+	(wire
+		(pts
+			(xy 195.58 125.73) (xy 195.58 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbcd147d-780b-4f95-a3ea-fc6d0eb92c6f")
 	)
 	(wire
 		(pts
@@ -3809,6 +3905,163 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 195.58 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "251093cc-cc68-4dd0-87fc-76831c8c51df")
+		(property "Reference" "#PWR05"
+			(at 195.58 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 195.58 156.5331 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 195.58 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "564a68f4-1a0c-4642-8763-76f82ede0d45")
+		)
+		(instances
+			(project "SophiaHDMI"
+				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 200.66 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a45aead-45ee-48d2-ac77-b662681d75e0")
+		(property "Reference" "H15"
+			(at 203.2 120.7078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 203.2 123.1321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:MountingHole"
+			(at 200.66 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 200.66 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "adbe9dc2-b9d3-49af-95a1-8ecb9ef77dd2")
+		)
+		(instances
+			(project "SophiaHDMI"
+				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
+					(reference "H15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Audio:AudioJack3")
 		(at 109.22 163.83 180)
 		(unit 1)
@@ -4054,6 +4307,164 @@
 			(project "SophiaHDMI"
 				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 208.28 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47dc27cf-5658-42cc-bbfe-7f3c21eeab2e")
+		(property "Reference" "H16"
+			(at 210.82 120.7078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 210.82 123.1321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:MountingHole"
+			(at 208.28 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 208.28 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06608da1-f57c-4378-9e28-a98bb883b9bb")
+		)
+		(instances
+			(project "SophiaHDMI"
+				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
+					(reference "H16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 215.9 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e0f81dd-579e-40a3-9016-b1ebec5d6d4d")
+		(property "Reference" "H17"
+			(at 218.44 120.7078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 218.44 123.1321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:MountingHole"
+			(at 215.9 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 215.9 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8254393c-ab0e-4fe8-8f97-319ad66df612")
+		)
+		(instances
+			(project "SophiaHDMI"
+				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
+					(reference "H17")
 					(unit 1)
 				)
 			)
@@ -4916,6 +5327,85 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
+		(at 231.14 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5865e30-e423-4380-a6c0-da1e5cd885fc")
+		(property "Reference" "H19"
+			(at 233.68 120.7078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 233.68 123.1321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:MountingHole"
+			(at 231.14 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 231.14 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53854517-f436-4c26-96d4-bbc06aa75e5c")
+		)
+		(instances
+			(project "SophiaHDMI"
+				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
+					(reference "H19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
 		(at 200.66 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -4988,6 +5478,85 @@
 			(project "SophiaHDMI"
 				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 223.52 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd6846af-704d-47cc-86f1-d183177e3f84")
+		(property "Reference" "H18"
+			(at 226.06 120.7078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 226.06 123.1321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:MountingHole"
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "003b6133-b554-467a-aa26-83a1d1e3c001")
+		)
+		(instances
+			(project "SophiaHDMI"
+				(path "/91d798b6-e8b2-49c5-a357-a94f55eb2eb2"
+					(reference "H18")
 					(unit 1)
 				)
 			)
