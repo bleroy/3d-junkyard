@@ -3531,7 +3531,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_small"
 			(at 208.28 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4016,7 +4016,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_smaller"
 			(at 200.66 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -4346,7 +4346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_smaller"
 			(at 208.28 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -4425,7 +4425,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_smaller"
 			(at 215.9 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -4740,7 +4740,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_small"
 			(at 223.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5202,7 +5202,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_small"
 			(at 238.76 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5359,7 +5359,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_smaller"
 			(at 231.14 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5517,7 +5517,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_smaller"
 			(at 223.52 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5596,7 +5596,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_small"
 			(at 200.66 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5675,7 +5675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_small"
 			(at 231.14 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5990,7 +5990,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:MountingHole"
+		(property "Footprint" "Library:MountingHole_small"
 			(at 215.9 134.62 0)
 			(hide yes)
 			(show_name no)
