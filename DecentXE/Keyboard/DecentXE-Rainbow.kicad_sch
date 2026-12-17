@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Decent XE Keyboard - Rainbow")
-		(date "2026-11-02")
-		(rev "16R")
+		(date "2026-12-15")
+		(rev "16.1R")
 		(company "Decent Engineering")
 	)
 	(lib_symbols
@@ -3931,6 +3931,12 @@
 		(uuid "dfa18469-c50b-4548-9137-8de1ff8ae3f2")
 	)
 	(junction
+		(at 144.78 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0ff9fb1-0d42-4091-8e58-26bf9138103e")
+	)
+	(junction
 		(at 166.37 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7472,6 +7478,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 181.61) (xy 144.78 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f012a7b2-87ce-4c3e-99b7-8676b1720ed0")
+	)
+	(wire
+		(pts
 			(xy 264.16 78.74) (xy 274.32 78.74)
 		)
 		(stroke
@@ -9088,7 +9104,7 @@
 			(justify left bottom)
 		)
 		(uuid "2c607990-e3f9-49b8-946f-e8a020d631a2")
-		(property "Netclass" "Power"
+		(property "Net Class" "Power"
 			(at 139.7 181.0004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9123,7 +9139,7 @@
 			(justify left bottom)
 		)
 		(uuid "5e25c297-b153-4990-98ad-10fee9c1b1f0")
-		(property "Netclass" "Power"
+		(property "Net Class" "Power"
 			(at 239.3696 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9158,7 +9174,7 @@
 			(justify left bottom)
 		)
 		(uuid "6a5d52af-f277-4aa4-abc9-ad0b89205936")
-		(property "Netclass" "Power"
+		(property "Net Class" "Power"
 			(at 121.92 181.0004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9193,7 +9209,7 @@
 			(justify right bottom)
 		)
 		(uuid "ab79ab52-b9a5-4383-aa6d-8ef894902566")
-		(property "Netclass" "Power"
+		(property "Net Class" "Power"
 			(at 153.0096 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9228,7 +9244,7 @@
 			(justify left bottom)
 		)
 		(uuid "f67a142d-d0dc-4d01-9308-abeee58dd62b")
-		(property "Netclass" "Power"
+		(property "Net Class" "Power"
 			(at 226.6696 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9346,7 +9362,7 @@
 			(uuid "bf798407-0164-46d5-bbe8-3cac96c9565f")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D1")
 					(unit 1)
@@ -9448,7 +9464,7 @@
 			(uuid "369bc050-f6e5-48b6-8127-82a10063cec4")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW7")
 					(unit 1)
@@ -9550,7 +9566,7 @@
 			(uuid "3bee3637-6f1f-4e9e-badc-0dcb4a13e1fb")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW6")
 					(unit 1)
@@ -9652,7 +9668,7 @@
 			(uuid "74ed0eda-50ab-4573-b735-6618cab127a4")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWU1")
 					(unit 1)
@@ -9754,7 +9770,7 @@
 			(uuid "8f1f7229-a366-419d-9edc-906ebbb682ab")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWY1")
 					(unit 1)
@@ -9856,7 +9872,7 @@
 			(uuid "ef8dbda2-18ee-4089-9072-fcdcaff4ad05")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWJ1")
 					(unit 1)
@@ -9958,7 +9974,7 @@
 			(uuid "3249cfd9-c579-4701-932e-6f4ee1ed0b42")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWH1")
 					(unit 1)
@@ -10060,7 +10076,7 @@
 			(uuid "72646d2f-1ab2-41c5-b18d-842a62142d68")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWSpc1")
 					(unit 1)
@@ -10162,7 +10178,7 @@
 			(uuid "c3466848-847c-45e5-9fc8-7dd29c9152df")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWHlp1")
 					(unit 1)
@@ -10264,7 +10280,7 @@
 			(uuid "500da3b5-f100-4756-8289-96a6155970be")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWN1")
 					(unit 1)
@@ -10366,7 +10382,7 @@
 			(uuid "03353e5b-7140-453e-8150-5d0b01a3f2d5")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWK1")
 					(unit 1)
@@ -10468,7 +10484,7 @@
 			(uuid "6ae1bca3-efe0-4248-b320-dc46396e05f4")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWG1")
 					(unit 1)
@@ -10570,7 +10586,7 @@
 			(uuid "ef13e513-acfa-4ef5-ac3d-f76f05da382b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWM1")
 					(unit 1)
@@ -10672,7 +10688,7 @@
 			(uuid "16354241-be73-4bb2-a797-2ec656bba52b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWB1")
 					(unit 1)
@@ -10774,7 +10790,7 @@
 			(uuid "4a16c264-251c-4068-accc-3b6abc6587fd")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW8")
 					(unit 1)
@@ -10876,7 +10892,7 @@
 			(uuid "805e8519-bbd0-4f40-9076-3f3a61530be0")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW5")
 					(unit 1)
@@ -10978,7 +10994,7 @@
 			(uuid "914c0f6e-42d9-4724-84b6-4837e5fa2410")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWI1")
 					(unit 1)
@@ -11080,7 +11096,7 @@
 			(uuid "b8230444-d6e5-4876-93ed-fc033f08698d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWT1")
 					(unit 1)
@@ -11182,7 +11198,7 @@
 			(uuid "30424edd-2e8c-4164-8cd5-fb736ad2065a")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWL1")
 					(unit 1)
@@ -11284,7 +11300,7 @@
 			(uuid "3bddf646-3335-4f79-a1cf-cb4fd4077ee0")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWF1")
 					(unit 1)
@@ -11386,7 +11402,7 @@
 			(uuid "2a186680-f42c-4fe2-988d-38f145f6436d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWComma1")
 					(unit 1)
@@ -11488,7 +11504,7 @@
 			(uuid "b0d0f61f-8824-403f-b7c5-c511cce68c58")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWV1")
 					(unit 1)
@@ -11590,7 +11606,7 @@
 			(uuid "8d54e2fd-80e7-4c7c-add5-f9f466253751")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW9")
 					(unit 1)
@@ -11692,7 +11708,7 @@
 			(uuid "dd76c7d4-d7be-4573-b594-cb8e17c159d4")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW4")
 					(unit 1)
@@ -11794,7 +11810,7 @@
 			(uuid "050002cc-53db-4203-a210-b276d9cd7372")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWO1")
 					(unit 1)
@@ -11896,7 +11912,7 @@
 			(uuid "8901d597-531c-484d-9211-d5a861cbf6a0")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWR1")
 					(unit 1)
@@ -11998,7 +12014,7 @@
 			(uuid "14b72763-74ab-45df-bd36-7eac47fd9cb8")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWSemi1")
 					(unit 1)
@@ -12100,7 +12116,7 @@
 			(uuid "36c80e0a-c893-443c-b4e2-a563b10cde63")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWD1")
 					(unit 1)
@@ -12202,7 +12218,7 @@
 			(uuid "e9d01f3b-6889-4df0-900a-cc60c2d5364a")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWPeriod1")
 					(unit 1)
@@ -12304,7 +12320,7 @@
 			(uuid "c05d785b-66ea-42ea-aadb-3db6c4cf695a")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWC1")
 					(unit 1)
@@ -12406,7 +12422,7 @@
 			(uuid "547aa651-e343-4584-855e-e942bca31204")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW0")
 					(unit 1)
@@ -12508,7 +12524,7 @@
 			(uuid "4f1b9f2b-7d21-4aef-8efb-c85b91e5acfa")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW3")
 					(unit 1)
@@ -12610,7 +12626,7 @@
 			(uuid "2caa6854-09b5-430b-9c6d-e39ff917e26a")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWP1")
 					(unit 1)
@@ -12712,7 +12728,7 @@
 			(uuid "a62fdd31-fc3b-4afa-93d6-5cdcaa6f6204")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWE1")
 					(unit 1)
@@ -12814,7 +12830,7 @@
 			(uuid "6a9d5ca4-253d-43f1-ab3f-4e95c30d5f1b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWPlus1")
 					(unit 1)
@@ -12916,7 +12932,7 @@
 			(uuid "12a2d63b-5743-46a4-91b2-d0b5d483abbc")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWS1")
 					(unit 1)
@@ -13018,7 +13034,7 @@
 			(uuid "296eda7d-57c1-40de-8e8e-00cb45c0acb3")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWSlash1")
 					(unit 1)
@@ -13120,7 +13136,7 @@
 			(uuid "36ee6cee-2684-44cd-9dba-5a4e809c4304")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWX1")
 					(unit 1)
@@ -13222,7 +13238,7 @@
 			(uuid "99449361-d03e-457e-9be0-7c32acac015d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWLT1")
 					(unit 1)
@@ -13324,7 +13340,7 @@
 			(uuid "d255d867-8ae1-47cb-8bdd-6b5c37bd0833")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW2")
 					(unit 1)
@@ -13426,7 +13442,7 @@
 			(uuid "1b014ebe-82a5-4485-9a1e-fd4384195f8d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWDash1")
 					(unit 1)
@@ -13528,7 +13544,7 @@
 			(uuid "5f20e03e-98e6-4c87-ba81-a20faccc081d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWW1")
 					(unit 1)
@@ -13630,7 +13646,7 @@
 			(uuid "4c746c30-8982-493b-839c-beda8973c326")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWStar1")
 					(unit 1)
@@ -13732,7 +13748,7 @@
 			(uuid "c8f3031c-c315-4e93-b205-9f615c6d76fe")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWA1")
 					(unit 1)
@@ -13834,7 +13850,7 @@
 			(uuid "accabc6c-343c-451b-b8a8-93d03011d950")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWInv1")
 					(unit 1)
@@ -13936,7 +13952,7 @@
 			(uuid "a1c4e8cd-207e-42eb-a8c2-7d09a891d7e5")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWZ1")
 					(unit 1)
@@ -14038,7 +14054,7 @@
 			(uuid "c6ae5d46-5d6d-470d-ba83-6d2e3c2feeea")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWGT1")
 					(unit 1)
@@ -14140,7 +14156,7 @@
 			(uuid "7caca498-0c3e-458c-8db5-2b7d91cd2132")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW1")
 					(unit 1)
@@ -14242,7 +14258,7 @@
 			(uuid "9a56dfbe-8643-4d28-bf27-6ed576a1d85d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWEqual1")
 					(unit 1)
@@ -14344,7 +14360,7 @@
 			(uuid "d3146796-1d0e-4fbd-a678-b09497f5b940")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWQ1")
 					(unit 1)
@@ -14446,7 +14462,7 @@
 			(uuid "6e4fdb4f-6ce3-45df-a99e-10febae9ff31")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWDel1")
 					(unit 1)
@@ -14548,7 +14564,7 @@
 			(uuid "e1669825-ddf5-45c2-9e8a-592d9d67e2f6")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWEsc1")
 					(unit 1)
@@ -14650,7 +14666,7 @@
 			(uuid "c05594b9-d19a-429a-ac0a-bcfe0b524da2")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWRet1")
 					(unit 1)
@@ -14752,7 +14768,7 @@
 			(uuid "f767c241-0d2a-4a60-af21-e950fbb9f412")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWTab1")
 					(unit 1)
@@ -14854,7 +14870,7 @@
 			(uuid "a11faa0b-e8ea-4df5-9c48-0fcb89cfdf83")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWCps1")
 					(unit 1)
@@ -14956,7 +14972,7 @@
 			(uuid "c855939e-33fb-4664-9ad6-50c4c0536a66")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWBrk1")
 					(unit 1)
@@ -15058,7 +15074,7 @@
 			(uuid "d658a137-b98f-4b19-ada6-31782d57b57e")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWCtl1")
 					(unit 1)
@@ -15160,7 +15176,7 @@
 			(uuid "701aaab7-c7a6-4c51-841e-472a58a04d21")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWLeftSft1")
 					(unit 1)
@@ -15262,7 +15278,7 @@
 			(uuid "a5ea4a1f-1903-4930-8eca-c8833dcc2150")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWStart1")
 					(unit 1)
@@ -15364,7 +15380,7 @@
 			(uuid "59046228-bc6b-4691-b6c7-ec9ef8034838")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWSelect1")
 					(unit 1)
@@ -15466,7 +15482,7 @@
 			(uuid "16866a64-c8d3-4fa6-87e7-e15e690191a6")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWOption1")
 					(unit 1)
@@ -15568,7 +15584,7 @@
 			(uuid "4089dfab-6113-422c-b52d-3c5aa12584cc")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWReset1")
 					(unit 1)
@@ -15670,7 +15686,7 @@
 			(uuid "2c75b0fd-8d39-4134-8230-331aada634fa")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SWRightSft1")
 					(unit 1)
@@ -15769,7 +15785,7 @@
 			(uuid "270cdf22-9738-4a0c-862b-13e2dbb476b3")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "J3")
 					(unit 1)
@@ -15848,7 +15864,7 @@
 			(uuid "b888e8ba-c9f5-42a5-ae03-522b148837a5")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP7")
 					(unit 1)
@@ -15927,7 +15943,7 @@
 			(uuid "493f29a1-c09f-49ba-a61e-87564c87d692")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP18")
 					(unit 1)
@@ -16040,7 +16056,7 @@
 			(uuid "f113c852-9cb1-4dd6-9374-5d2cce5d322e")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D91")
 					(unit 1)
@@ -16126,7 +16142,7 @@
 			(uuid "3c704b93-8225-4d96-a213-eb6c31716f37")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "J4")
 					(unit 1)
@@ -16205,7 +16221,7 @@
 			(uuid "d57b2dda-16e2-4538-941b-95465a7887ec")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP14")
 					(unit 1)
@@ -16284,7 +16300,7 @@
 			(uuid "8c9af9c7-0919-4137-b602-9c22da741793")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP4")
 					(unit 1)
@@ -16362,7 +16378,7 @@
 			(uuid "3a41f7b4-171e-448b-9878-fa853fe6b7d8")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP32")
 					(unit 1)
@@ -16475,7 +16491,7 @@
 			(uuid "2008ebe9-8fff-4e8f-8f75-d699dc3192bf")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D95")
 					(unit 1)
@@ -16554,7 +16570,7 @@
 			(uuid "67ab37f2-8314-47bd-8730-d16f93ac8218")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP9")
 					(unit 1)
@@ -16632,7 +16648,7 @@
 			(uuid "5d5abc6d-a215-4978-900a-5ed362615dcc")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP20")
 					(unit 1)
@@ -16745,9 +16761,87 @@
 			(uuid "27a1c1b6-435b-4b99-a325-6c1a7c0b9ca1")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25bc0e0a-a601-46bc-9b15-e5bbb2112f04")
+		(property "Reference" "#PWR0143"
+			(at 144.78 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12c22048-76b2-48ff-b359-8995db705bb8")
+		)
+		(instances
+			(project "DecentXE-Rainbow"
+				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -16858,7 +16952,7 @@
 			(uuid "466c65e5-c4dc-4d90-b1db-fc3697d39934")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D110")
 					(unit 1)
@@ -16971,7 +17065,7 @@
 			(uuid "0e444b53-e43c-48da-809f-7a885f3eca9f")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D121")
 					(unit 1)
@@ -17049,7 +17143,7 @@
 			(uuid "87ad0f6f-1256-495e-b6d9-e8fcdab1c727")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP30")
 					(unit 1)
@@ -17162,7 +17256,7 @@
 			(uuid "612cc765-e23f-4566-9ba5-c3770537f830")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D116")
 					(unit 1)
@@ -17275,7 +17369,7 @@
 			(uuid "91831b48-3911-400c-a703-50dda8c2b974")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D93")
 					(unit 1)
@@ -17354,7 +17448,7 @@
 			(uuid "5397633c-ab05-4f91-ba8d-d7855b2d71fb")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP17")
 					(unit 1)
@@ -17466,7 +17560,7 @@
 			(uuid "befd9ef7-ea1c-481e-ab2e-db0eb6b2f57c")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "U1")
 					(unit 1)
@@ -17579,7 +17673,7 @@
 			(uuid "fcf95285-7431-436a-b620-644bfd60e293")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D104")
 					(unit 1)
@@ -17670,7 +17764,7 @@
 			(uuid "74039f50-f6af-461a-8b4f-0e9eeda5b66c")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW11")
 					(unit 1)
@@ -17783,7 +17877,7 @@
 			(uuid "d3111424-4353-4d41-b728-df2c343a95ba")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D89")
 					(unit 1)
@@ -17896,9 +17990,102 @@
 			(uuid "e7f90c43-4902-4c85-9e61-2252a0793f4e")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 144.78 187.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "470ac153-f2d0-4001-9973-1f3e5c1f7db5")
+		(property "Reference" "C69"
+			(at 147.701 186.7478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "220uF"
+			(at 147.701 189.1721 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 143.8148 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 144.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C412252"
+			(at 144.78 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2e5b9d3f-f86a-400f-9e5e-2d3a4d37c624")
+		)
+		(pin "1"
+			(uuid "0fe9be45-7e09-4be7-82da-b0bd2f1af648")
+		)
+		(instances
+			(project "DecentXE-Rainbow"
+				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
+					(reference "C69")
 					(unit 1)
 				)
 			)
@@ -17974,7 +18161,7 @@
 			(uuid "a131d0c3-1f2c-44a5-9931-e615c0ca7ee0")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP31")
 					(unit 1)
@@ -18050,7 +18237,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "H4")
 					(unit 1)
@@ -18140,7 +18327,7 @@
 			(uuid "2e761851-7e63-4917-93c8-414157f3001d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "R3")
 					(unit 1)
@@ -18253,7 +18440,7 @@
 			(uuid "f947c8a3-51c2-46cb-8ce4-c81c2d11817e")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D87")
 					(unit 1)
@@ -18366,7 +18553,7 @@
 			(uuid "5cfdc090-35a5-48d6-a614-79b20a400c6c")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D107")
 					(unit 1)
@@ -18479,7 +18666,7 @@
 			(uuid "f80be2a7-feed-43b9-adf5-e4787a664512")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D96")
 					(unit 1)
@@ -18592,7 +18779,7 @@
 			(uuid "9fa84563-dbe3-4667-8011-7a516c1985b6")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D72")
 					(unit 1)
@@ -18705,7 +18892,7 @@
 			(uuid "45a00e16-69d8-405a-a60b-f6b6e45e0865")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D69")
 					(unit 1)
@@ -18818,7 +19005,7 @@
 			(uuid "599ad84a-0c8f-4f90-83de-8171476d5e1b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D82")
 					(unit 1)
@@ -18931,7 +19118,7 @@
 			(uuid "9f6113af-4731-4eb6-a25b-bb5d0f4b54b9")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D109")
 					(unit 1)
@@ -19007,7 +19194,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "H3")
 					(unit 1)
@@ -19085,7 +19272,7 @@
 			(uuid "574e6ecf-7c1d-4762-8948-e42646fc20f5")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR06")
 					(unit 1)
@@ -19161,7 +19348,7 @@
 			(uuid "eee4a6f5-8d82-49e9-b5be-88ae1a600dd7")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP29")
 					(unit 1)
@@ -19274,7 +19461,7 @@
 			(uuid "19810e47-df12-4a68-b043-8a91e7acdbb0")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D88")
 					(unit 1)
@@ -19353,7 +19540,7 @@
 			(uuid "3380889f-ca0a-426b-a819-f3b7174776b4")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP16")
 					(unit 1)
@@ -19432,7 +19619,7 @@
 			(uuid "20078115-14fa-4e23-8203-b8ad53b46578")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP5")
 					(unit 1)
@@ -19545,7 +19732,7 @@
 			(uuid "2a9b540d-7d22-457f-9cf0-a80e9e1d42b9")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D98")
 					(unit 1)
@@ -19658,7 +19845,7 @@
 			(uuid "d8932419-0cda-4818-a5c8-8d80714d4084")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D114")
 					(unit 1)
@@ -19771,7 +19958,7 @@
 			(uuid "d2ebab4b-c2fc-4079-90b8-5c455307c57c")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D68")
 					(unit 1)
@@ -19847,7 +20034,7 @@
 			(uuid "e8740e71-5bd0-4dcd-afe7-c1c55b6df9bb")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP25")
 					(unit 1)
@@ -19960,7 +20147,7 @@
 			(uuid "6aea6955-8ead-471c-b604-6c7a2436c517")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D124")
 					(unit 1)
@@ -20073,7 +20260,7 @@
 			(uuid "2d59c077-cb42-4c70-a882-d11a7c4f7503")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D97")
 					(unit 1)
@@ -20186,7 +20373,7 @@
 			(uuid "900aab35-14eb-4085-ab1d-da15d638e1c8")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D76")
 					(unit 1)
@@ -20265,7 +20452,7 @@
 			(uuid "ecba830a-c97a-4c85-8b18-988b73187a09")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP8")
 					(unit 1)
@@ -20378,7 +20565,7 @@
 			(uuid "fd2b51ef-9411-4368-99b7-069f0a7ac644")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D85")
 					(unit 1)
@@ -20456,7 +20643,7 @@
 			(uuid "e0a6fc65-f5c1-4a51-a945-b92655319571")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR03")
 					(unit 1)
@@ -20532,7 +20719,7 @@
 			(uuid "e3501107-f350-4e4a-9151-46c50b2817b3")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP27")
 					(unit 1)
@@ -20645,7 +20832,7 @@
 			(uuid "ecf3b490-c5ab-4909-b1c0-7dd66b2c8aa3")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D83")
 					(unit 1)
@@ -20758,7 +20945,7 @@
 			(uuid "084e28c5-0996-465b-aaa9-357dac644c63")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D100")
 					(unit 1)
@@ -20837,7 +21024,7 @@
 			(uuid "d646c756-c6b7-46e9-baad-edc044aa1297")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP11")
 					(unit 1)
@@ -20950,7 +21137,7 @@
 			(uuid "ae1b77d3-ec87-4acd-b59b-65bb8d8f7b66")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D77")
 					(unit 1)
@@ -21029,7 +21216,7 @@
 			(uuid "b60b5713-f345-4210-b7fc-652ba2095b9d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP13")
 					(unit 1)
@@ -21142,7 +21329,7 @@
 			(uuid "76c15d5b-a1c3-430d-9304-945e8a49eaf4")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D105")
 					(unit 1)
@@ -21220,7 +21407,7 @@
 			(uuid "fe39deab-c7f5-4859-b089-df19ba8c886d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP28")
 					(unit 1)
@@ -21310,7 +21497,7 @@
 			(uuid "3e86851d-eef4-42ac-80a8-8a65de8080f8")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "R1")
 					(unit 1)
@@ -21388,7 +21575,7 @@
 			(uuid "063ac4a4-bde4-4338-b745-49b1f0114098")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR05")
 					(unit 1)
@@ -21478,7 +21665,7 @@
 			(uuid "395ef1a9-efcb-43fc-aad4-cbe328596e92")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "SW10")
 					(unit 1)
@@ -21569,7 +21756,7 @@
 			(uuid "0041970a-76e5-416a-9082-1208914deb68")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "C67")
 					(unit 1)
@@ -21645,7 +21832,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "H2")
 					(unit 1)
@@ -21758,7 +21945,7 @@
 			(uuid "a7a2f49b-a083-49aa-b4dc-e0339854bca1")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D120")
 					(unit 1)
@@ -21837,7 +22024,7 @@
 			(uuid "2768931c-04e6-426c-a39f-ba00659c5af7")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP12")
 					(unit 1)
@@ -21916,7 +22103,7 @@
 			(uuid "e1ec885d-566c-4ef5-b2a7-d4d0aa7e5162")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP3")
 					(unit 1)
@@ -22029,7 +22216,7 @@
 			(uuid "d827f85e-02a7-4005-9c8f-8d70eb51b883")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D79")
 					(unit 1)
@@ -22105,7 +22292,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "H1")
 					(unit 1)
@@ -22218,7 +22405,7 @@
 			(uuid "dc60947a-e06e-4f02-b98c-0c3af4ca0cc6")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D101")
 					(unit 1)
@@ -22331,7 +22518,7 @@
 			(uuid "2c09865c-b492-45cb-841b-1c4417ff1cb9")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D78")
 					(unit 1)
@@ -22444,7 +22631,7 @@
 			(uuid "6b10a821-98e2-477f-867c-3b5dda46835b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D106")
 					(unit 1)
@@ -22522,7 +22709,7 @@
 			(uuid "69a29d05-f974-4b52-a069-b7282ba98b92")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR0137")
 					(unit 1)
@@ -22614,7 +22801,7 @@
 			(uuid "eb4445f3-ecb6-4ad7-b0fd-66b0806d593f")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "J1")
 					(unit 1)
@@ -22692,7 +22879,7 @@
 			(uuid "7091772c-e095-4775-9566-87e8b4712abf")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP26")
 					(unit 1)
@@ -22770,7 +22957,7 @@
 			(uuid "0f7b0e1e-8148-49a9-83b8-c3c5a56dfb2f")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR0139")
 					(unit 1)
@@ -22883,7 +23070,7 @@
 			(uuid "157a64f3-6c4d-47df-8dfb-1335a6c8283e")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D103")
 					(unit 1)
@@ -22996,7 +23183,7 @@
 			(uuid "a879a918-da1e-4d0b-9051-22915dac2c80")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D112")
 					(unit 1)
@@ -23074,7 +23261,7 @@
 			(uuid "f2bfc5cf-415b-4195-962c-f89c2d72c99a")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR04")
 					(unit 1)
@@ -23153,7 +23340,7 @@
 			(uuid "9dd14452-6c36-434b-94f3-5ea59784af99")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP24")
 					(unit 1)
@@ -23266,7 +23453,7 @@
 			(uuid "a517f6f6-0ad7-4fc1-bf01-c4856aefbef3")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D70")
 					(unit 1)
@@ -23379,7 +23566,7 @@
 			(uuid "05477d1d-e9a6-4b92-8d12-87bc2de8b6ff")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D81")
 					(unit 1)
@@ -23460,7 +23647,7 @@
 			(uuid "d1387406-7b90-464a-880a-3edd0544218f")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "J6")
 					(unit 1)
@@ -23538,7 +23725,7 @@
 			(uuid "be03e852-0cbc-40cf-88c3-04923cb5f05e")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR0138")
 					(unit 1)
@@ -23651,7 +23838,7 @@
 			(uuid "fb1792e8-200e-4cb3-9a81-89b84ef0e97b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D90")
 					(unit 1)
@@ -23730,7 +23917,7 @@
 			(uuid "f0b387bf-4e3b-449a-b697-3ff5440789d8")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP1")
 					(unit 1)
@@ -23809,7 +23996,7 @@
 			(uuid "0397a24c-63aa-48ad-a1c0-d40f90d66cf2")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP6")
 					(unit 1)
@@ -23922,7 +24109,7 @@
 			(uuid "98671ff0-bcd4-4c3d-8830-1a06990251c3")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D117")
 					(unit 1)
@@ -24035,7 +24222,7 @@
 			(uuid "2036e56c-3490-4cce-bc25-18f1af7994f8")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D119")
 					(unit 1)
@@ -24148,7 +24335,7 @@
 			(uuid "25bc0609-ba4b-4178-9fc6-a1d6f03028c7")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D99")
 					(unit 1)
@@ -24239,7 +24426,7 @@
 			(uuid "f2a9b520-e78b-48da-ab34-a1df5f9a4763")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D125")
 					(unit 1)
@@ -24329,7 +24516,7 @@
 			(uuid "8bef4907-82ae-4e63-aaae-de2002a31ef6")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "R2")
 					(unit 1)
@@ -24407,7 +24594,7 @@
 			(uuid "15afe60e-bb7f-466a-bb54-3e9cac98f48e")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "#PWR0140")
 					(unit 1)
@@ -24493,7 +24680,7 @@
 			(uuid "9ccf5f65-1d05-4d58-a52b-cbbbef47a4ba")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "J5")
 					(unit 1)
@@ -24606,7 +24793,7 @@
 			(uuid "0d829a9b-939d-4887-9ef5-d48d5a11713d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D123")
 					(unit 1)
@@ -24719,7 +24906,7 @@
 			(uuid "656dce5b-a19c-4ca6-bd2e-f4c1e4e24ad8")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D74")
 					(unit 1)
@@ -24832,7 +25019,7 @@
 			(uuid "7bbf4002-ec37-430c-8b56-00018948b0a2")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D92")
 					(unit 1)
@@ -24911,7 +25098,7 @@
 			(uuid "beff9499-5415-4856-82ac-16eb5c785b04")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP19")
 					(unit 1)
@@ -25084,7 +25271,7 @@
 			(uuid "ab987c0a-8ba8-4c96-b126-fb82f5aef2ae")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "J2")
 					(unit 1)
@@ -25197,7 +25384,7 @@
 			(uuid "3cf2faf9-de55-405f-bdf3-bebc593e4b65")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D94")
 					(unit 1)
@@ -25310,7 +25497,7 @@
 			(uuid "2e2b160a-65d7-4d08-8837-8c7ddd332de9")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D111")
 					(unit 1)
@@ -25389,7 +25576,7 @@
 			(uuid "b7e210ef-d2f1-484d-81b7-eee3fe826467")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP15")
 					(unit 1)
@@ -25502,7 +25689,7 @@
 			(uuid "4ec0686f-f804-4c9d-8480-ad34343f48bc")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D115")
 					(unit 1)
@@ -25615,7 +25802,7 @@
 			(uuid "339d5580-cc12-4c25-af4a-51887bb21543")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D102")
 					(unit 1)
@@ -25728,7 +25915,7 @@
 			(uuid "38de4984-016b-4784-947f-7d74b414dde5")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D122")
 					(unit 1)
@@ -25841,7 +26028,7 @@
 			(uuid "d5601d4d-745b-41ee-9624-c11890c8b34b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D113")
 					(unit 1)
@@ -25954,7 +26141,7 @@
 			(uuid "daf4213c-967a-4830-a5be-fdabc3a97452")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D73")
 					(unit 1)
@@ -26067,7 +26254,7 @@
 			(uuid "00a61b64-66b4-4201-9d0c-d0395f6128c7")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D84")
 					(unit 1)
@@ -26180,7 +26367,7 @@
 			(uuid "d51d26c0-37b0-43ee-b3f3-6cc916d2843b")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D86")
 					(unit 1)
@@ -26211,14 +26398,14 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 137.668 186.944 0)
+			(at 141.224 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
@@ -26258,7 +26445,7 @@
 			(uuid "155aa19e-2ac8-4ccf-a2dc-01dcf93de4cc")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP2")
 					(unit 1)
@@ -26337,7 +26524,7 @@
 			(uuid "dc56614d-d877-4cbe-9ce4-3b3d41265d2a")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "TP10")
 					(unit 1)
@@ -26450,7 +26637,7 @@
 			(uuid "afed722b-1e98-4540-8377-5f7b45330a1d")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D75")
 					(unit 1)
@@ -26563,7 +26750,7 @@
 			(uuid "5fbabc80-0f3c-4f99-aab4-6084ef1ae5c9")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D71")
 					(unit 1)
@@ -26676,7 +26863,7 @@
 			(uuid "f1ed6df2-d463-4f40-8017-4aa431cd6908")
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(reference "D108")
 					(unit 1)
@@ -26744,7 +26931,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "28")
 				)
@@ -26811,7 +26998,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "55")
 				)
@@ -26878,7 +27065,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "15")
 				)
@@ -26945,7 +27132,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "34")
 				)
@@ -27012,7 +27199,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "45")
 				)
@@ -27079,7 +27266,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "42")
 				)
@@ -27145,7 +27332,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "68")
 				)
@@ -27212,7 +27399,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "6")
 				)
@@ -27279,7 +27466,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "41")
 				)
@@ -27346,7 +27533,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "36")
 				)
@@ -27413,7 +27600,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "32")
 				)
@@ -27480,7 +27667,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "19")
 				)
@@ -27547,7 +27734,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "26")
 				)
@@ -27614,7 +27801,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "24")
 				)
@@ -27681,7 +27868,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "39")
 				)
@@ -27748,7 +27935,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "48")
 				)
@@ -27815,7 +28002,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "12")
 				)
@@ -27882,7 +28069,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "57")
 				)
@@ -27949,7 +28136,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "4")
 				)
@@ -28016,7 +28203,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "52")
 				)
@@ -28083,7 +28270,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "2")
 				)
@@ -28150,7 +28337,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "29")
 				)
@@ -28217,7 +28404,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "31")
 				)
@@ -28284,7 +28471,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "37")
 				)
@@ -28351,7 +28538,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "22")
 				)
@@ -28418,7 +28605,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "23")
 				)
@@ -28485,7 +28672,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "8")
 				)
@@ -28552,7 +28739,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "30")
 				)
@@ -28619,7 +28806,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "60")
 				)
@@ -28686,7 +28873,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "63")
 				)
@@ -28753,7 +28940,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "47")
 				)
@@ -28820,7 +29007,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "59")
 				)
@@ -28887,7 +29074,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "3")
 				)
@@ -28954,7 +29141,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "18")
 				)
@@ -29021,7 +29208,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "51")
 				)
@@ -29088,7 +29275,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "65")
 				)
@@ -29155,7 +29342,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "21")
 				)
@@ -29222,7 +29409,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "35")
 				)
@@ -29289,7 +29476,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "43")
 				)
@@ -29356,7 +29543,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "9")
 				)
@@ -29423,7 +29610,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "49")
 				)
@@ -29490,7 +29677,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "33")
 				)
@@ -29557,7 +29744,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "25")
 				)
@@ -29624,7 +29811,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "67")
 				)
@@ -29691,7 +29878,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "50")
 				)
@@ -29758,7 +29945,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "62")
 				)
@@ -29825,7 +30012,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "46")
 				)
@@ -29892,7 +30079,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "16")
 				)
@@ -29959,7 +30146,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "38")
 				)
@@ -30026,7 +30213,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "5")
 				)
@@ -30093,7 +30280,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "10")
 				)
@@ -30160,7 +30347,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "64")
 				)
@@ -30227,7 +30414,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "61")
 				)
@@ -30294,7 +30481,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "54")
 				)
@@ -30361,7 +30548,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "56")
 				)
@@ -30428,7 +30615,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "7")
 				)
@@ -30495,7 +30682,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "40")
 				)
@@ -30562,7 +30749,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "53")
 				)
@@ -30629,7 +30816,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "27")
 				)
@@ -30696,7 +30883,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "13")
 				)
@@ -30763,7 +30950,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "14")
 				)
@@ -30830,7 +31017,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "17")
 				)
@@ -30897,7 +31084,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "20")
 				)
@@ -30964,7 +31151,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "58")
 				)
@@ -31031,7 +31218,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "44")
 				)
@@ -31098,7 +31285,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "11")
 				)
@@ -31165,7 +31352,7 @@
 			)
 		)
 		(instances
-			(project "DecentXE-Rainbow.kicad_pro"
+			(project "DecentXE-Rainbow"
 				(path "/2f215f15-3d52-4c91-93e6-3ea03a95622f"
 					(page "66")
 				)
