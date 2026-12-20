@@ -16347,7 +16347,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "100"
 			(at 359.41 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16390,7 +16390,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C11702"
+		(property "LCSC Part" "C25076"
 			(at 359.41 207.01 90)
 			(hide yes)
 			(show_name no)
@@ -27506,7 +27506,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "1k"
 			(at 325.12 118.1354 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27549,7 +27549,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25091"
+		(property "LCSC Part" "C11702"
 			(at 325.12 118.11 90)
 			(hide yes)
 			(show_name no)
