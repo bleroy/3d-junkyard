@@ -266,12 +266,6 @@
 		(path "/00000000-0000-0000-0000-00006094fa2d")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -398,9 +392,9 @@
 			(uuid "a6834279-9fa8-40f0-ba97-f6b0233e4279")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -494,12 +488,6 @@
 		(path "/00000000-0000-0000-0000-00006093ebf1")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -626,9 +614,9 @@
 			(uuid "bd1be8fa-c3b7-4602-8f4c-d9af8a9a86e4")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -722,12 +710,6 @@
 		(path "/00000000-0000-0000-0000-00006094976d")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -854,9 +836,9 @@
 			(uuid "cae40d28-9e3c-4437-8126-d12653ffdcd3")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -950,12 +932,6 @@
 		(path "/00000000-0000-0000-0000-000060938cf3")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1082,9 +1058,9 @@
 			(uuid "29e82998-fdd8-43b2-a3a3-f9e7a21fc237")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -1178,12 +1154,6 @@
 		(path "/00000000-0000-0000-0000-000060949791")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1310,9 +1280,9 @@
 			(uuid "85535023-6820-4114-96e5-2f690bcfb42e")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -1406,12 +1376,6 @@
 		(path "/00000000-0000-0000-0000-0000609369c5")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1538,9 +1502,9 @@
 			(uuid "445fb0af-e4a1-4122-98a9-533441e8a215")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -1634,12 +1598,6 @@
 		(path "/00000000-0000-0000-0000-00006094ae4d")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1766,9 +1724,9 @@
 			(uuid "80f6bb4c-6f50-4dd6-88ae-607cbbcc3cb0")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -2243,12 +2201,6 @@
 		(path "/00000000-0000-0000-0000-00006093a18f")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2375,9 +2327,9 @@
 			(uuid "b9ccfcbe-030b-4bd9-a522-84998404ce00")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -2471,12 +2423,6 @@
 		(path "/00000000-0000-0000-0000-000060943505")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2603,9 +2549,9 @@
 			(uuid "f14b2e12-f2ad-4277-acd1-b844b0731278")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -2699,12 +2645,6 @@
 		(path "/00000000-0000-0000-0000-000060940f71")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2831,9 +2771,9 @@
 			(uuid "82431589-61d9-4741-910b-96e73f2d26ae")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10192,12 +10132,6 @@
 		(path "/00000000-0000-0000-0000-000060940f7d")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10324,9 +10258,9 @@
 			(uuid "6573cf33-7c0f-4215-8e27-2820529c8b53")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10420,12 +10354,6 @@
 		(path "/00000000-0000-0000-0000-000060974ea9")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10552,9 +10480,9 @@
 			(uuid "931089ee-cf6d-4656-a588-15889b6f7310")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10767,12 +10695,6 @@
 		(path "/00000000-0000-0000-0000-00006093ebdf")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10899,9 +10821,9 @@
 			(uuid "cb276094-8f68-47b5-857d-77db3c759c98")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10995,12 +10917,6 @@
 		(path "/00000000-0000-0000-0000-00006093ebe5")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11127,9 +11043,9 @@
 			(uuid "fcafdb59-c794-4df8-adc6-1f5f454b308d")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11223,12 +11139,6 @@
 		(path "/00000000-0000-0000-0000-000060949779")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11355,9 +11265,9 @@
 			(uuid "0cd4db74-e786-4849-acc3-10684d2aa13e")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11451,12 +11361,6 @@
 		(path "/00000000-0000-0000-0000-00006094977f")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11583,9 +11487,9 @@
 			(uuid "5964d558-8256-4d6d-86df-d55687224639")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11679,12 +11583,6 @@
 		(path "/00000000-0000-0000-0000-000060945e29")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11811,9 +11709,9 @@
 			(uuid "db7be749-852d-43eb-9cb9-72a3b58acf58")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11907,12 +11805,6 @@
 		(path "/00000000-0000-0000-0000-0000609369cb")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12039,9 +11931,9 @@
 			(uuid "14119e50-3e12-4292-a2a7-8e904355131d")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12135,12 +12027,6 @@
 		(path "/00000000-0000-0000-0000-000060945e47")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12267,9 +12153,9 @@
 			(uuid "172e7576-0679-44a1-8b9e-7777401ac540")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12480,12 +12366,6 @@
 		(path "/00000000-0000-0000-0000-000060940f83")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12612,9 +12492,9 @@
 			(uuid "5790513c-7a57-4e82-9a06-e4253cd99785")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12708,12 +12588,6 @@
 		(path "/00000000-0000-0000-0000-000060945e41")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12840,9 +12714,9 @@
 			(uuid "0c6a4ea2-0deb-4074-9276-10270b0c7c24")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12936,12 +12810,6 @@
 		(path "/00000000-0000-0000-0000-00006094ae3b")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13068,9 +12936,9 @@
 			(uuid "8ea8bbad-a871-4258-b029-ebf3b4765528")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13164,12 +13032,6 @@
 		(path "/00000000-0000-0000-0000-000060949785")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13296,9 +13158,9 @@
 			(uuid "96d9b3a2-341b-4899-a40a-efa5df56a34d")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13392,12 +13254,6 @@
 		(path "/00000000-0000-0000-0000-000060943511")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13524,9 +13380,9 @@
 			(uuid "3e41b6b3-3825-4dd7-8ce3-d07fd6a1b00d")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13620,12 +13476,6 @@
 		(path "/00000000-0000-0000-0000-00006094351d")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13752,9 +13602,9 @@
 			(uuid "eb8085d4-a130-4161-be02-ed1691ad053c")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14216,12 +14066,6 @@
 		(path "/00000000-0000-0000-0000-000060945e2f")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14348,9 +14192,9 @@
 			(uuid "d7e917d6-7225-4454-ae81-0c78988d654a")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14444,12 +14288,6 @@
 		(path "/00000000-0000-0000-0000-00006094be82")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14576,9 +14414,9 @@
 			(uuid "a908e50a-36c9-4926-9881-bfeddfc8b3ec")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14672,12 +14510,6 @@
 		(path "/00000000-0000-0000-0000-00006093ebeb")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14804,9 +14636,9 @@
 			(uuid "f70943df-fd88-49ba-a9d7-6f94d974b96f")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15013,12 +14845,6 @@
 		(path "/00000000-0000-0000-0000-00006093d71d")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15145,9 +14971,9 @@
 			(uuid "3f0c8ff3-467a-4cff-848e-1c1de55efe09")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15241,12 +15067,6 @@
 		(path "/00000000-0000-0000-0000-00006094ae47")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15373,9 +15193,9 @@
 			(uuid "b587e177-5031-479d-9ee9-992e546b9ad3")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15837,12 +15657,6 @@
 		(path "/00000000-0000-0000-0000-00006094ae41")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15969,9 +15783,9 @@
 			(uuid "9594bb56-9ddc-4099-bc00-38f3c966515e")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16065,12 +15879,6 @@
 		(path "/00000000-0000-0000-0000-000060940f6b")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16197,9 +16005,9 @@
 			(uuid "5bb2da25-ab50-4b4b-ae5f-b58f1e50a8d5")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16293,12 +16101,6 @@
 		(path "/00000000-0000-0000-0000-0000609385f9")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16425,9 +16227,9 @@
 			(uuid "165d9509-4be4-42bd-b369-1ef55259461e")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16655,12 +16457,6 @@
 		(path "/00000000-0000-0000-0000-0000609385f3")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16787,9 +16583,9 @@
 			(uuid "7e1ee649-3429-4f1e-a74b-b608cc03b00f")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16883,12 +16679,6 @@
 		(path "/00000000-0000-0000-0000-000060943517")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17015,9 +16805,9 @@
 			(uuid "0386b4ea-ceae-4e5e-8080-2aa9676f5bda")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17111,12 +16901,6 @@
 		(path "/00000000-0000-0000-0000-000060945e53")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17243,9 +17027,9 @@
 			(uuid "00f3abc2-9c85-4f63-bb5b-9ad6304325fd")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17339,12 +17123,6 @@
 		(path "/00000000-0000-0000-0000-0000609434ff")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17471,9 +17249,9 @@
 			(uuid "51433c52-39e1-4c33-9cfe-b9cb571de618")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17567,12 +17345,6 @@
 		(path "/00000000-0000-0000-0000-000060940f65")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17699,9 +17471,9 @@
 			(uuid "87993231-2b12-4294-a6d3-e7138b45fae2")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17914,12 +17686,6 @@
 		(path "/00000000-0000-0000-0000-00006093d729")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18046,9 +17812,9 @@
 			(uuid "c5b10134-15c1-44e9-8bd2-a82f5024e963")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18142,12 +17908,6 @@
 		(path "/00000000-0000-0000-0000-00006093d723")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18274,9 +18034,9 @@
 			(uuid "bca59aad-726c-40de-8f15-e803f63e7f5e")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18370,12 +18130,6 @@
 		(path "/00000000-0000-0000-0000-000060940f8f")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18502,9 +18256,9 @@
 			(uuid "45e010ce-0f6a-4395-8a0c-68060b2cc12a")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18598,12 +18352,6 @@
 		(path "/00000000-0000-0000-0000-0000609350ed")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18730,9 +18478,9 @@
 			(uuid "94ce4b07-bb31-419e-a43c-17ca40087c0a")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18826,12 +18574,6 @@
 		(path "/00000000-0000-0000-0000-00006094b99f")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18958,9 +18700,9 @@
 			(uuid "5e742161-7c04-494a-aff7-e1304d30e33b")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19054,12 +18796,6 @@
 		(path "/00000000-0000-0000-0000-00006094c3b2")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19186,9 +18922,9 @@
 			(uuid "39c597b8-7de9-4e5c-9754-e9bb5866e8b5")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19282,12 +19018,6 @@
 		(path "/00000000-0000-0000-0000-00006094fa1b")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19414,9 +19144,9 @@
 			(uuid "b9049259-baab-47ec-a8b4-c6c082419980")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19510,12 +19240,6 @@
 		(path "/00000000-0000-0000-0000-0000609434f3")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19642,9 +19366,9 @@
 			(uuid "2defd578-bb22-4e26-9c5e-79559a5b7f1f")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19738,12 +19462,6 @@
 		(path "/00000000-0000-0000-0000-00006094350b")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19870,9 +19588,9 @@
 			(uuid "ab070eaf-1f78-4f52-9199-149714d67c02")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19966,12 +19684,6 @@
 		(path "/00000000-0000-0000-0000-00006094b4bf")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20098,9 +19810,9 @@
 			(uuid "52503718-afab-4b3f-b05b-93b7b568a0e0")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20194,12 +19906,6 @@
 		(path "/00000000-0000-0000-0000-000060945e3b")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20326,9 +20032,9 @@
 			(uuid "a2b4bf06-7e0f-470e-97f7-9bc3d0b96a21")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20422,12 +20128,6 @@
 		(path "/00000000-0000-0000-0000-000060938ced")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20554,9 +20254,9 @@
 			(uuid "f89c2523-955c-49df-98fa-1f5b8d013e12")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20650,12 +20350,6 @@
 		(path "/00000000-0000-0000-0000-000060945e4d")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20782,9 +20476,9 @@
 			(uuid "143dc865-a9e6-4a02-b500-f3e9ad823de4")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21129,12 +20823,6 @@
 		(path "/00000000-0000-0000-0000-00006094fa21")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21261,9 +20949,9 @@
 			(uuid "4ea9c448-418a-4310-a84e-f41a77cdf237")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21596,12 +21284,6 @@
 		(path "/00000000-0000-0000-0000-00006094978b")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21728,9 +21410,9 @@
 			(uuid "3f74c5e1-cb83-4792-a962-b16c7677f059")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23062,12 +22744,6 @@
 		(path "/00000000-0000-0000-0000-000060945e35")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23194,9 +22870,9 @@
 			(uuid "9af81a5d-5061-41c3-b354-16ceb8e8e19d")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23290,12 +22966,6 @@
 		(path "/00000000-0000-0000-0000-00006094fa27")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23422,9 +23092,9 @@
 			(uuid "db4d9d50-e270-44f2-af1b-c7ccee0ed472")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23518,12 +23188,6 @@
 		(path "/00000000-0000-0000-0000-000060940f77")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23650,9 +23314,9 @@
 			(uuid "e36f3675-bbc9-4ed1-9ff5-52c4a7606555")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23746,12 +23410,6 @@
 		(path "/00000000-0000-0000-0000-000060949773")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23878,9 +23536,9 @@
 			(uuid "922d1be2-a13f-404f-ae55-d85d909f671b")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23974,12 +23632,6 @@
 		(path "/00000000-0000-0000-0000-000060935c0a")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24106,9 +23758,9 @@
 			(uuid "cbe23937-f1bf-4406-b050-45ee62ba9c17")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25026,12 +24678,6 @@
 		(path "/00000000-0000-0000-0000-0000609434f9")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25158,9 +24804,9 @@
 			(uuid "47e31400-32b5-4e61-9f8b-7678f7ff21cd")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25759,12 +25405,6 @@
 		(path "/00000000-0000-0000-0000-00006093d72f")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25891,9 +25531,9 @@
 			(uuid "e560a52c-80d3-4d3c-9572-a9971d5f0b7e")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25987,12 +25627,6 @@
 		(path "/00000000-0000-0000-0000-000060940f89")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26119,9 +25753,9 @@
 			(uuid "cfe214bc-6e3a-46f3-aa0f-5d86763e2dbe")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26215,12 +25849,6 @@
 		(path "/00000000-0000-0000-0000-000060949767")
 		(sheetname "/")
 		(sheetfile "DecentXE-LowPro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26347,9 +25975,9 @@
 			(uuid "b1321919-016c-4aee-9cff-422c6372c9ec")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_CPG135001D0X.step"
+		(model "C:/Users/blero/Documents/kicad/easyeda2kicad/easyeda2kicad.3dshapes/SW_Kailh_Choc_V1.stp"
 			(offset
-				(xyz 0 -5 3)
+				(xyz 0 -5 0)
 			)
 			(scale
 				(xyz 1 1 1)
