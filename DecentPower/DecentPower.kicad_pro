@@ -76,60 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "annular_width|47910000|47207500|4762d83c-abb2-4511-9d31-611280ca9a16|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "annular_width|53690000|47207500|fa4ef052-f7c4-42b9-a6e1-af8d67d3ab01|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "clearance|47875000|47737500|1359b519-5c97-4b01-b0e3-b9dff2023ee8|4762d83c-abb2-4511-9d31-611280ca9a16",
-          ""
-        ],
-        [
-          "clearance|53725000|47737500|27d8b9cc-1ee9-48e0-828d-50d9e30f434a|fa4ef052-f7c4-42b9-a6e1-af8d67d3ab01",
-          ""
-        ],
-        [
-          "copper_edge_clearance|40628000|76990000|3f16ab37-4d7a-41cb-a920-be3d3eb4e371|1e1003ae-d872-4542-98a9-aef66705876f",
-          ""
-        ],
-        [
-          "copper_edge_clearance|40628000|79290000|3f16ab37-4d7a-41cb-a920-be3d3eb4e371|f1474ce3-bf38-4356-80f1-45bb410a6c07",
-          ""
-        ],
-        [
-          "copper_edge_clearance|40710000|67851000|3f16ab37-4d7a-41cb-a920-be3d3eb4e371|ad5de671-9f2b-428f-8063-bfd63b6c0e9c",
-          ""
-        ],
-        [
-          "copper_edge_clearance|40710000|70099000|3f16ab37-4d7a-41cb-a920-be3d3eb4e371|2f7d6f8c-6797-4b03-abd7-d5588c522d86",
-          ""
-        ],
-        [
-          "copper_edge_clearance|60961000|60302000|74209105-ee14-4858-8bd4-f5b4249e0e64|38ea3521-d05b-4006-ba0d-cd17d1359476",
-          ""
-        ],
-        [
-          "copper_edge_clearance|60961000|62202000|74209105-ee14-4858-8bd4-f5b4249e0e64|2ab917dc-1065-466b-9824-8d33ec2fafbe",
-          ""
-        ],
-        [
-          "copper_edge_clearance|60969000|63733000|74209105-ee14-4858-8bd4-f5b4249e0e64|afca97ce-1f43-44c2-814d-ef638a744d2b",
-          ""
-        ],
-        [
-          "hole_clearance|48125000|47737500|0c76fb8b-3faa-45b6-9fab-bb49cc43b16d|4762d83c-abb2-4511-9d31-611280ca9a16",
-          ""
-        ],
-        [
-          "hole_clearance|53475000|47737500|8164fad6-9d5c-4625-adaa-60a05d2ced07|fa4ef052-f7c4-42b9-a6e1-af8d67d3ab01",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
